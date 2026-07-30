@@ -1,0 +1,147 @@
+h1 {
+    background-color: #0C60B7;
+    margin: 0;
+    padding: 1rem;
+    text-align: center;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+.db-message {
+    background-color: #D19FC6;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    padding: 0.8rem;
+    margin: 1.5rem 1.5rem 0rem 1.5rem;
+}
+
+.main-container {
+    display: flex;
+    padding: 1.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: #0C60B7;
+    padding: 1rem;
+    height: fit-content;
+    margin-right: 1.5rem;
+}
+
+form label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+form label span {
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    margin-bottom: 0.2rem;
+}
+
+form label select {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    width: 200px;
+    padding: 0.5rem 0.4rem;
+    background-color: aliceblue;
+    border: none;
+}
+
+form label select:hover {
+    background-color: rgba(240, 248, 255, 0.9);
+}
+
+form label select option {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+.search-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.search-btns button {
+    border-radius: 4px;
+    padding: 0.3rem 0.5rem;
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+.search-btns button:hover {
+    cursor: pointer;
+}
+
+.search-btns button:first-of-type {
+    border: 2px solid #b6dff8;
+    background-color: #b6dff8;
+}
+
+.search-btns button:last-of-type {
+    color: white;
+    border: 2px solid #b6dff8;
+    background-color: #0C60B7;
+}
+
+.search-result {
+    background-color: aliceblue;
+    flex: 1;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    padding: 1rem;
+}
+
+.initial-message {
+    color: #0C60B7;
+}
+
+.search-result div {
+    border: 2px solid #0C60B7;
+    background-color: #b6dff8;
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+.search-result div:last-of-type {
+    margin-bottom: 0rem;
+}
+
+.search-result div p {
+    margin: 0;
+    margin-bottom: 0.2rem;
+}
+
+.search-result div p:last-of-type {
+    margin: 0;
+}
+
+.search-result div p span {
+    font-weight: 600;
+}
