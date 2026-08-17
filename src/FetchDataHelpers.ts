@@ -2,7 +2,7 @@ export const fetchCrops = async (setLoading: any, setError: any, setCrops: any) 
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/select/crops`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/crops`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setCrops(data);
@@ -19,7 +19,7 @@ export const fetchPathogenTypes = async (setLoading: any, setError: any, setPath
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/select/pathogenTypes`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/pathogenTypes`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setPathogenTypes(data);
@@ -36,7 +36,7 @@ export const fetchLocations = async (setLoading: any, setError: any, setLocation
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/select/locations`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/locations`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setLocations(data);
@@ -53,7 +53,7 @@ export const filterByAll = async (setLoading: any, setError: any, cropId: string
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/filter/crop/${cropId}/pathogenType/${pathogenTypeId}/location/${locationId}`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/crop/${cropId}/pathogenType/${pathogenTypeId}/location/${locationId}`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setData(data);
@@ -70,7 +70,7 @@ export const filterByCropAndPathogenType = async (setLoading: any, setError: any
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/filter/crop/${cropId}/pathogenType/${pathogenTypeId}`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/crop/${cropId}/pathogenType/${pathogenTypeId}`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setData(data);
@@ -87,7 +87,7 @@ export const filterByCropAndLocation = async (setLoading: any, setError: any, cr
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/filter/crop/${cropId}/location/${locationId}`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/crop/${cropId}/location/${locationId}`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setData(data);
@@ -104,7 +104,7 @@ export const filterByPathogenTypeAndLocation = async (setLoading: any, setError:
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/filter/pathogenType/${pathogenTypeId}/location/${locationId}`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/pathogenType/${pathogenTypeId}/location/${locationId}`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setData(data);
@@ -121,7 +121,7 @@ export const filterByCrop = async (setLoading: any, setError: any, cropId: strin
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/filter/crop/${cropId}`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/crop/${cropId}`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setData(data);
@@ -138,7 +138,7 @@ export const filterByPathogenType = async (setLoading: any, setError: any, patho
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/filter/pathogenType/${pathogenTypeId}`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/pathogenType/${pathogenTypeId}`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setData(data);
@@ -155,7 +155,7 @@ export const filterByLocation = async (setLoading: any, setError: any, locationI
     setLoading(true);
 
     try {
-        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/filter/location/${locationId}`);
+        const response = await fetch(`${import.meta.env.VITE_CROP_PATHOLOGY_API}/api/location/${locationId}`);
         const data = await response.json();
         if (!response.ok) throw new Error(data.message);
         setData(data);
